@@ -12,6 +12,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 <!-- pages:start -->
 - [Did America Just Catch China In Local AI? (Inkling 2 Mini)](/inkling-2-mini-vs-qwen-3-8-27b/)
 - [Is Local AI Dying? (It's Getting Too Expensive)](/is-local-ai-dying-too-expensive/)
+- [Local AI In 2027: What's Coming](/local-ai-in-2027-whats-coming/)
 - [What's Happening To Qwen? (Qwen4-Max Is Closed)](/whats-happening-to-qwen-closed/)
 - [Local AI On A $150 Mini PC](/local-ai-on-a-150-mini-pc/)
 - [NVIDIA's 74B Local AI Fits In 24GB (Nemotron 3.5 Bolt)](/nemotron-3-5-bolt-74b-24gb/)
