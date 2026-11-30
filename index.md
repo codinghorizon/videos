@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
 - [A 120B Model On An 8GB GPU](/120b-model-on-8gb-gpu/)
 - [Did America Just Catch China In Local AI? (Inkling 2 Mini)](/inkling-2-mini-vs-qwen-3-8-27b/)
 - [Is Local AI Dying? (It's Getting Too Expensive)](/is-local-ai-dying-too-expensive/)
