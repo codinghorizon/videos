@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
+- [Intel Arc For Local AI: Is It Finally Good?](/intel-arc-local-ai-finally-good/)
 - [Qwen 3.8 27B On A $45 PC (Every Cheap Build)](/qwen-3-8-27b-45-dollar-pc/)
 - [The Biggest Lie About Local AI](/biggest-lie-about-local-ai/)
 - [A 120B Model On An 8GB GPU](/120b-model-on-8gb-gpu/)
