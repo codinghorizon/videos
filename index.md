@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
+- [Qwen 3.8 27B On A $45 PC (Every Cheap Build)](/qwen-3-8-27b-45-dollar-pc/)
 - [A 120B Model On An 8GB GPU](/120b-model-on-8gb-gpu/)
 - [Did America Just Catch China In Local AI? (Inkling 2 Mini)](/inkling-2-mini-vs-qwen-3-8-27b/)
 - [Is Local AI Dying? (It's Getting Too Expensive)](/is-local-ai-dying-too-expensive/)
