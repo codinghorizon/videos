@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Amazon Just Gave Away A 1.1 Trillion Parameter AI](/amazon-ergo-local-ai/)
+- [Local AI Just Changed Forever](/local-ai-just-changed-forever/)
 - [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
 - [Intel Arc For Local AI: Is It Finally Good?](/intel-arc-local-ai-finally-good/)
 - [Qwen 3.8 27B On A $45 PC (Every Cheap Build)](/qwen-3-8-27b-45-dollar-pc/)
