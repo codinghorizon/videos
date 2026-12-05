@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Every Way To Get 48GB VRAM For Local AI](/every-way-48gb-vram-local-ai/)
+- [How Much GPT 6 Costs To Run As Local AI](/gpt-6-local-ai-cost/)
 - [Amazon Just Gave Away A 1.1 Trillion Parameter AI](/amazon-ergo-local-ai/)
 - [Local AI Just Changed Forever](/local-ai-just-changed-forever/)
 - [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
