@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Every Way To Get 48GB VRAM For Local AI](/every-way-48gb-vram-local-ai/)
 - [Amazon Just Gave Away A 1.1 Trillion Parameter AI](/amazon-ergo-local-ai/)
 - [Local AI Just Changed Forever](/local-ai-just-changed-forever/)
 - [Cyber Monday Local AI Deals Worth Buying](/cyber-monday-local-ai-deals/)
