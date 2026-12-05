@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Can Gaming Laptop Local AI Replace Your $20 Plan?](/gaming-laptop-local-ai-vs-20-plan/)
+- [China's 64GB GPU Is Coming For Your Local AI](/china-64gb-gpu-local-ai/)
 - [Every Way To Get 48GB VRAM For Local AI](/every-way-48gb-vram-local-ai/)
 - [How Much GPT 6 Costs To Run As Local AI](/gpt-6-local-ai-cost/)
 - [Amazon Just Gave Away A 1.1 Trillion Parameter AI](/amazon-ergo-local-ai/)
