@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Amazon Ergo Local AI Gets 1.02 Tok/s On 128GB](/amazon-ergo-local-ai-cost/)
 - [Can Gaming Laptop Local AI Replace Your $20 Plan?](/gaming-laptop-local-ai-vs-20-plan/)
 - [China's 64GB GPU Is Coming For Your Local AI](/china-64gb-gpu-local-ai/)
 - [Every Way To Get 48GB VRAM For Local AI](/every-way-48gb-vram-local-ai/)
