@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Don't Buy a $16 Xeon for Local AI (Do This)](/16-dollar-xeon-local-ai-real-cost/)
 - [Local AI vs ChatLLM: Is $10 A Month Better Than Your GPU?](/local-ai-vs-chatllm/)
 - [You Don't Need an RTX 5090 for Local AI (77 tok/s)](/rtx-3060-enough-qwen-4-35b/)
 - [Your Old PC Just Got 2x Faster at Local AI (Strata)](/old-pc-2x-faster-local-ai-strata/)
