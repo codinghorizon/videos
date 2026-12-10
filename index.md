@@ -12,6 +12,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 <!-- pages:start -->
 - [Local AI vs ChatLLM: Is $10 A Month Better Than Your GPU?](/local-ai-vs-chatllm/)
 - [You Don't Need an RTX 5090 for Local AI (77 tok/s)](/rtx-3060-enough-qwen-4-35b/)
+- [Your Old PC Just Got 2x Faster at Local AI (Strata)](/old-pc-2x-faster-local-ai-strata/)
 - [Amazon Ergo Local AI Gets 1.02 Tok/s On 128GB](/amazon-ergo-local-ai-cost/)
 - [Can Gaming Laptop Local AI Replace Your $20 Plan?](/gaming-laptop-local-ai-vs-20-plan/)
 - [China's 64GB GPU Is Coming For Your Local AI](/china-64gb-gpu-local-ai/)
