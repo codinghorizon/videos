@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [OpenAI Is Coming for Your Local AI Rig](/gpt-6-3-astra-local-ai-rig/)
 - [What Would It Cost to Run Claude Opus 5.5 Locally?](/claude-opus-5-5-local-ai-cost/)
 - [Don't Buy a $16 Xeon for Local AI (Do This)](/16-dollar-xeon-local-ai-real-cost/)
 - [Local AI vs ChatLLM: Is $10 A Month Better Than Your GPU?](/local-ai-vs-chatllm/)
