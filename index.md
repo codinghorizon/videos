@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Don't Buy a New PC for Local AI (Do This)](/dont-buy-new-pc-local-ai-ram/)
+- [Is a 2.74T Model Finally Possible on Local AI?](/minimax-m4-2-74t-local-ai/)
 - [What Would It Cost to Run Kimi K3.1 Pro Locally?](/kimi-k3-1-pro-local-ai-cost/)
 - [OpenAI Is Coming for Your Local AI Rig](/gpt-6-3-astra-local-ai-rig/)
 - [What Would It Cost to Run Claude Opus 5.5 Locally?](/claude-opus-5-5-local-ai-cost/)
