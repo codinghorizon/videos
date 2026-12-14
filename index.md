@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Don't Buy a Mac Studio for Local AI (Do This)](/dont-buy-mac-studio-128gb-local-ai/)
 - [Don't Buy a New PC for Local AI (Do This)](/dont-buy-new-pc-local-ai-ram/)
 - [Is a 2.74T Model Finally Possible on Local AI?](/minimax-m4-2-74t-local-ai/)
 - [What Would It Cost to Run Kimi K3.1 Pro Locally?](/kimi-k3-1-pro-local-ai-cost/)
