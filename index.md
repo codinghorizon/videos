@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Best Models for Local AI Right Now (8GB to 128GB VRAM)](/best-local-ai-models-every-vram-december-2026/)
+- [Free Local AI Models: Not What You Think](/free-local-ai-models-hugging-face-safety/)
 - [Qwen 4 Air Is Coming (Don't Buy a GPU Yet)](/qwen-4-air-buy-or-wait/)
 - [Washington Is Coming for Your Local AI Models](/trace-act-local-ai-models/)
 - [What Would It Cost to Run DeepSeek V4.1 Flash Locally?](/deepseek-v4-1-flash-1214-local-ai-cost/)
