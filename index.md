@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Best Models for Local AI Right Now (8GB to 128GB VRAM)](/best-local-ai-models-every-vram-december-2026/)
 - [What Would It Cost to Run DeepSeek V4.1 Flash Locally?](/deepseek-v4-1-flash-1214-local-ai-cost/)
 - [Don't Buy a Mac Studio for Local AI (Do This)](/dont-buy-mac-studio-128gb-local-ai/)
 - [Don't Buy a New PC for Local AI (Do This)](/dont-buy-new-pc-local-ai-ram/)
