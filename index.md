@@ -12,6 +12,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 <!-- pages:start -->
 - [Best Models for Local AI Right Now (8GB to 128GB VRAM)](/best-local-ai-models-every-vram-december-2026/)
 - [What Would It Cost to Run DeepSeek V4.1 Flash Locally?](/deepseek-v4-1-flash-1214-local-ai-cost/)
+- [You Don't Need a $200 ChatGPT Plan Anymore (Qwen 4 + Hermes)](/replace-200-chatgpt-plan-hermes-qwen-4/)
 - [Don't Buy a Mac Studio for Local AI (Do This)](/dont-buy-mac-studio-128gb-local-ai/)
 - [Don't Buy a New PC for Local AI (Do This)](/dont-buy-new-pc-local-ai-ram/)
 - [Is a 2.74T Model Finally Possible on Local AI?](/minimax-m4-2-74t-local-ai/)
