@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Can a Mac Mini Replace Your $100 ChatGPT Subscription?](/mac-mini-replace-100-chatgpt-skydive/)
 - [Best Models for Local AI Right Now (8GB to 128GB VRAM)](/best-local-ai-models-every-vram-december-2026/)
 - [Free Local AI Models: Not What You Think](/free-local-ai-models-hugging-face-safety/)
 - [Qwen 4 Air Is Coming (Don't Buy a GPU Yet)](/qwen-4-air-buy-or-wait/)
