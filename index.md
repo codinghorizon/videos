@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [Can a Mac Mini Replace Your $100 ChatGPT Subscription?](/mac-mini-replace-100-chatgpt-skydive/)
+- [Is 8GB All You Need for Uncensored Qwen 4?](/uncensored-qwen-4-35b-8gb-gpu/)
 - [You Don't Need an Expensive Mac Anymore (Qwen 4 35B)](/which-mac-for-qwen-4-35b-local-ai/)
 - [Your Local AI Is Not as Far Behind Claude as You Think](/local-ai-vs-claude-opus-4-8-qwen-4-35b/)
 - [Best Models for Local AI Right Now (8GB to 128GB VRAM)](/best-local-ai-models-every-vram-december-2026/)
