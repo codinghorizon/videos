@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [How Close Is Local AI To Claude Now?](/how-close-is-local-ai-to-claude-now/)
 - [Best GPU for Local AI Right Now (Buy or Wait for CES 2027)](/best-gpu-local-ai-buy-or-wait-ces-2027/)
 - [Can a Mac Mini Replace Your $100 ChatGPT Subscription?](/mac-mini-replace-100-chatgpt-skydive/)
 - [Is 8GB All You Need for Uncensored Qwen 4?](/uncensored-qwen-4-35b-8gb-gpu/)
