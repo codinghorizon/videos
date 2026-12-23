@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Waiting For RAM Prices To Drop? It Could Cost You](/wait-for-ram-gpu-prices-local-ai/)
 - [How Close Is Local AI To Claude Now?](/how-close-is-local-ai-to-claude-now/)
 - [The Best Local AI On 96GB VRAM](/best-local-ai-models-96gb-vram/)
 - [Best GPU for Local AI Right Now (Buy or Wait for CES 2027)](/best-gpu-local-ai-buy-or-wait-ces-2027/)
