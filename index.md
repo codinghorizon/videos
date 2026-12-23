@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [Mac vs Nvidia vs AMD: Best For Local AI In 2027?](/mac-vs-nvidia-vs-amd-local-ai-2027/)
 - [Waiting For RAM Prices To Drop? It Could Cost You](/wait-for-ram-gpu-prices-local-ai/)
 - [How Close Is Local AI To Claude Now?](/how-close-is-local-ai-to-claude-now/)
 - [The Best Local AI On 96GB VRAM](/best-local-ai-models-96gb-vram/)
