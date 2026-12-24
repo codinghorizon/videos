@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [The Best And Worst Local AI GPUs (January 2027)](/best-worst-local-ai-gpus-january-2027/)
 - [China's 80GB AI Mini PC Is Coming For Your Local AI](/lenovo-ai-host-p7-80gb-local-ai/)
 - [Is Qwen 4 Still The Best Local AI?](/is-qwen-4-still-the-best-local-ai/)
 - [Mac vs Nvidia vs AMD: Best For Local AI In 2027?](/mac-vs-nvidia-vs-amd-local-ai-2027/)
