@@ -12,6 +12,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 <!-- pages:start -->
 - [Every Way To Run DeepSeek V4.1 Flash At Home, Ranked](/every-way-to-run-deepseek-v4-1-flash-at-home/)
 - [The Best And Worst Local AI GPUs (January 2027)](/best-worst-local-ai-gpus-january-2027/)
+- [The Best Local AI Hardware For $500](/best-local-ai-hardware-for-500/)
 - [The Best Way To Run Local AI On A Mac (Ollama vs LM Studio vs oMLX)](/best-way-to-run-local-ai-on-a-mac/)
 - [China's 80GB AI Mini PC Is Coming For Your Local AI](/lenovo-ai-host-p7-80gb-local-ai/)
 - [Is Qwen 4 Still The Best Local AI?](/is-qwen-4-still-the-best-local-ai/)
