@@ -11,6 +11,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 
 <!-- pages:start -->
 - [You're Probably Running The Wrong Local AI Model](/wrong-local-ai-model-stop-using/)
+- [You're Probably Using The Wrong Local AI Settings](/wrong-local-ai-settings/)
 - [Every Way To Run DeepSeek V4.1 Flash At Home, Ranked](/every-way-to-run-deepseek-v4-1-flash-at-home/)
 - [The Best And Worst Local AI GPUs (January 2027)](/best-worst-local-ai-gpus-january-2027/)
 - [The Best Local AI Hardware For $500](/best-local-ai-hardware-for-500/)
