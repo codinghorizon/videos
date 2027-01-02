@@ -10,6 +10,7 @@ The channel: [@LocallyExplains](https://www.youtube.com/@LocallyExplains)
 ## Every video
 
 <!-- pages:start -->
+- [How Close Is Local AI To ChatGPT?](/how-close-is-local-ai-to-chatgpt/)
 - [Nvidia's Tiny 4B AI Just Beat A 35B?](/nvidia-dory-2-4b-local-ai/)
 - [The End Of VRAM Limits For Local AI?](/kvbits-72x-less-memory-long-chats/)
 - [You're Probably Running The Wrong Local AI Model](/wrong-local-ai-model-stop-using/)
